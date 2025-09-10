@@ -1,0 +1,69 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  background: #2c2c2c;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+  color: white;
+  text-align: center;
+  width: 350px;
+}
+
+.login-container h2 {
+  margin-bottom: 10px;
+}
+
+.login-container p {
+  margin: 5px 0 15px;
+  color: #aaa;
+}
+
+.login-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+.login-container button {
+  width: 95%;
+  padding: 10px;
+  background: #2575fc;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-container button:hover {
+  background: #1e5fd9;
+}
+
+.social-login {
+  margin: 15px 0;
+}
+
+.social-login a {
+  margin: 0 5px;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.login-container a {
+  color: #aaa;
+  font-size: 14px;
+}
